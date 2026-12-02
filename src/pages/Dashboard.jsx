@@ -1,6 +1,10 @@
 import "./Dashboard.css";
 
 function Dashboard() {
+    const openChatbot = () => {
+        window.dispatchEvent(new Event("replyo:open-chat"));
+    };
+
     return (
         <main className="hero">
             <div className="hero-content">
@@ -19,7 +23,7 @@ function Dashboard() {
                     and keep your customers happy — around the clock.
                 </p>
 
-                <button className="hero-cta">
+                <button className="hero-cta" onClick={openChatbot}>
                     Try the Chatbot <span>→</span>
                 </button>
             </div>
@@ -49,7 +53,7 @@ function Dashboard() {
 
                 <div className="preview-input">
                     <span>Type your message...</span>
-                    <button>↑</button>
+                    <button type="button">↑</button>
                 </div>
             </div>
         </main>

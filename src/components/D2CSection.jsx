@@ -51,6 +51,10 @@ function D2CSection() {
           and get quick answers about their orders — creating a smoother
           shopping experience from browsing to delivery.
         </p>
+
+        <a className="product-cta" href="/contact">
+          Create a better store experience <span>→</span>
+        </a>
       </div>
     </section>
   );

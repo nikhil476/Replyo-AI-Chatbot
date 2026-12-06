@@ -24,7 +24,7 @@ function Footer() {
 
           <div>
             <h4>Get in touch</h4>
-            <a href="mailto:hello@replyo.ai">Contact us</a>
+            <a href="/contact">Contact us</a>
           </div>
         </div>
       </div>

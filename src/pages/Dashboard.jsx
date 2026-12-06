@@ -6,7 +6,7 @@ function Dashboard() {
     };
 
     return (
-        <main className="hero">
+        <main className="hero" id="product">
             <div className="hero-content">
                 <span className="hero-badge">
                     ✦ AI-powered customer support
@@ -23,12 +23,23 @@ function Dashboard() {
                     and keep your customers happy — around the clock.
                 </p>
 
-                <button className="hero-cta" onClick={openChatbot}>
-                    Try the Chatbot <span>→</span>
-                </button>
+                <div className="hero-actions">
+                    <button className="hero-cta" onClick={openChatbot}>
+                        Try the Chatbot <span>→</span>
+                    </button>
+                    <a className="hero-secondary" href="#features">
+                        Explore features <span>↓</span>
+                    </a>
+                </div>
+
+                <div className="hero-highlights" aria-label="Replyo benefits">
+                    <span><i>✓</i> Always-on support</span>
+                    <span><i>✓</i> Business-specific answers</span>
+                    <span><i>✓</i> Human handoff when needed</span>
+                </div>
             </div>
 
-            <div className="hero-preview">
+            <div className="hero-preview" aria-label="Preview of a Replyo customer support conversation">
                 <div className="preview-header">
                     <div className="preview-logo">R</div>
                     <div>
@@ -53,7 +64,7 @@ function Dashboard() {
 
                 <div className="preview-input">
                     <span>Type your message...</span>
-                    <button type="button">↑</button>
+                    <button type="button" aria-label="Send message preview">↑</button>
                 </div>
             </div>
         </main>

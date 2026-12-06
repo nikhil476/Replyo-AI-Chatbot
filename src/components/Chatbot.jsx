@@ -345,12 +345,12 @@ function Chatbot() {
                     </svg>
                 ) : (
                     <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                        <path d="M5.2 4.8h13.6a2.4 2.4 0 0 1 2.4 2.4v8.2a2.4 2.4 0 0 1-2.4 2.4h-7l-4.9 3v-3H5.2a2.4 2.4 0 0 1-2.4-2.4V7.2a2.4 2.4 0 0 1 2.4-2.4Z" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
-                        <path d="m12 8 .8 2.1L15 11l-2.2.9L12 14l-.8-2.1L9 11l2.2-.9L12 8Z" fill="currentColor" />
+                        <path d="M20 11.5a8 8 0 0 1-8 8 8.2 8.2 0 0 1-3.6-.83L4 20l1.33-4.03A8 8 0 1 1 20 11.5Z" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
+                        <circle cx="8.5" cy="11.5" r="1" fill="currentColor" />
+                        <circle cx="12" cy="11.5" r="1" fill="currentColor" />
+                        <circle cx="15.5" cy="11.5" r="1" fill="currentColor" />
                     </svg>
                 )}
-
-                {!isOpen && <span className="chatbot-toggle-ping" aria-hidden="true"></span>}
             </button>
         </div>
     );

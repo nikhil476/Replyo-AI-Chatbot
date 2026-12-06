@@ -1,6 +1,6 @@
 .chatbot-container {
   position: fixed;
-  right: 28px;
+  right: 44px;
   bottom: 28px;
   z-index: 1100;
 }
@@ -69,6 +69,24 @@
 
 .chatbot-toggle-open:hover {
   background: #241d32;
+}
+
+
+.chatbot-online-dot {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 11px;
+  height: 11px;
+  border: 2px solid #6d43c2;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.28);
+  pointer-events: none;
+}
+
+.chatbot-toggle-open .chatbot-online-dot {
+  display: none;
 }
 
 /* Chat window — dimensions intentionally retained. */
@@ -505,7 +523,7 @@
 
 @media (max-width: 520px) {
   .chatbot-container {
-    right: 20px;
+    right: 32px;
     bottom: 20px;
   }
 

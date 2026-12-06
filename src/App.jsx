@@ -10,11 +10,11 @@ import FeaturesSection from "./components/FeaturesSection";
 import HowItWorks from "./components/HowItWorks";
 import Footer from "./components/Footer";
 import Chatbot from "./components/Chatbot";
+import "./website-refresh.css";
 
 function Home() {
   return (
     <>
-      
       <Dashboard />
       <B2BSection />
       <D2CSection />
@@ -30,12 +30,12 @@ function App() {
   return (
     <BrowserRouter>
       <Topbar />
-
       <Routes>
-        <Route path="/" element={<Home />}/>
+        <Route path="/" element={<Home />} />
         <Route path="/contact" element={<Contact />} />
       </Routes>
     </BrowserRouter>
-  )
+  );
 }
+
 export default App;

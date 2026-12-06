@@ -351,6 +351,10 @@ function Chatbot() {
                         <circle cx="15.5" cy="11.5" r="1" fill="currentColor" />
                     </svg>
                 )}
+
+                {!isOpen && (
+                    <span className="chatbot-online-dot" aria-label="Online"></span>
+                )}
             </button>
         </div>
     );

@@ -15,6 +15,10 @@ function B2BSection() {
           Replyo handles enquiries, answers questions, and helps you capture
           valuable leads automatically.
         </p>
+
+        <a className="product-cta" href="/contact">
+          Discuss your use case <span>→</span>
+        </a>
       </div>
 
       <div className="product-card">
